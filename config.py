@@ -17,8 +17,8 @@ MLX_PATH = LMSTUDIO_MODELS / "mlx-community" / "gemma-4-26b-a4b-4bit"
 GGUF_PATH = (
     LMSTUDIO_MODELS
     / "lmstudio-community"
-    / "gemma-4-26B-A4B-it-GGUF"
-    / "gemma-4-26B-A4B-it-Q4_K_M.gguf"
+    / "gemma-4-26B-A4B-it-QAT-GGUF"
+    / "gemma-4-26B-A4B-it-QAT-Q4_0.gguf"
 )
 
 LLM_CTX = 4096
